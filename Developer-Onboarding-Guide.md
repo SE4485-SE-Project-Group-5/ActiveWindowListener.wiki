@@ -1,8 +1,8 @@
 # Developer Onboarding Guide
 
-**Disclaimer**: This project is extremely disorganized and incomplete. Many *many* parts were left unfinished (to see what I mean do a global search for "TODO"). There are duplicate assets scattered among the root directory and in `react-ui`. There are unfinished attempts at an installation process and/or an automation process. The main script is `flair.py`, which took me a while to find out. Several different locations have (differing) lists of (most not deprecated) dependencies for various different platforms. There is no "clean" script and the "build" script is a hacky pseudo-shell script that is meant to be run with Git Bash.
+**Disclaimer**: This project was extremely disorganized and incomplete. Many *many* parts were left unfinished (to see what I mean do a global search for "TODO"). There wereduplicate assets scattered among the root directory and in `react-ui` and unfinished attempts at an installation process and/or an automation process, several different locations have (differing) lists of (mostly not deprecated) dependencies for various different platforms, and the "build" script is a hacky pseudo-shell script that is meant to be run with Git Bash.
 
-I went through and made attempt to mitigate some of these issues by adding [Poetry](https://python-poetry.org/), a Python dependency management tool and by cleaning up a bunch of the code to the best of my ability.
+I went through and made attempt to mitigate some of these issues by adding [Poetry](https://python-poetry.org/), a Python dependency management tool, and by cleaning up a bunch of the code to the best of my ability.
 
 Here is a revamped step-by-step guide on getting a development environment properly set up for this project:
 
