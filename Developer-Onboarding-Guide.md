@@ -56,14 +56,14 @@ If you're not too attached to PyCharm, consider using [VS Code](https://code.vis
 
 ### Test development environment
 
-Run `python flair.py` to run the application in development mode. This should open the app and present the typical interface once the server starts.
+Run `python flair.py` or `inv start` to run the application in development mode. This should open the app and present the typical interface once the server starts.
 
 After a couple of seconds, the various processes that are running should show up in the table and the various details of your activity should show up underneath.
 
 Click the button to generate a visual and a PDF should be opened with a graphical view of your activity.
 
-This entire GUI is accessible at `http://localhost:43968/` in your web browser. From there you can use you browser's development tools for the React side of things.
+This entire GUI is also accessible at `http://localhost:43968/` in your web browser. From there you can use you browser's development tools for the React side of things.
 
 ### Test Build
 
-In Git Bash, run `create_windows_exe.sh`. Ensure application built successfully by running `./dist/flair.exe` and comparing application to that of the development environment.
+To build the executable, run `inv build`. Ensure application built successfully by running `./dist/flair/flair.exe` and comparing the application to that of the development environment.
