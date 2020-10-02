@@ -18,7 +18,7 @@ Here is a revamped step-by-step guide on getting a development environment prope
 5. [Yarn](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
 6. [MongoDB Server 4.4](https://www.mongodb.com/download-center/community)
    - Add to User Path
-7. [Graphviz 2.38](https://graphviz.gitlab.io/_pages/Download/Download_windows.html)
+7. [Graphviz 2.38](https://graphviz.gitlab.io/_pages/Download/Download_windows.html) [[msi](https://graphviz.gitlab.io/_pages/Download/windows/graphviz-2.38.msi), [zip](https://graphviz.gitlab.io/_pages/Download/windows/graphviz-2.38.zip)]
    - Add to User Path
    - Add to System Path
 
