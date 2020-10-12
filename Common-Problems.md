@@ -10,4 +10,4 @@ Make sure the requirements have been installed with `poetry install` and you hav
 
 ## "GENERATE BUSINESS PROCESS FLOW" button does not do anything
 
-Make sure Graphviz 2.38 is installed and has been added to the system PATH.
+Make sure Graphviz 2.38 is installed and has been added to the user PATH.
