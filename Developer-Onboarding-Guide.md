@@ -20,7 +20,6 @@ Here is a revamped step-by-step guide on getting a development environment prope
    - Add to User Path
 7. [Graphviz 2.38](https://graphviz.gitlab.io/_pages/Download/Download_windows.html) [[msi](https://graphviz.gitlab.io/_pages/Download/windows/graphviz-2.38.msi), [zip](https://graphviz.gitlab.io/_pages/Download/windows/graphviz-2.38.zip)]
    - Add to User Path
-   - Add to System Path
 
 For each of these, I used the `winget` CLI to install as opposed to downloading and installing manually from the website, but you can use whatever tool you'd like provided you are able to install the above versions.
 
